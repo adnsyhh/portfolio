@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -95,8 +95,13 @@
               >
             </h1>
             <h2 class="font-medium text-lg mb-5 text-primary">
-              Student College
+              Software Engineering Enthusiast
             </h2>
+
+            <p class="text-base mb-8 leading-relaxed">
+              Informatics graduate with an interest in software development,
+              data analytics, and technology-driven solutions.
+            </p>
 
             <a
               href="#contact"
@@ -128,11 +133,12 @@
           <div class="w-full px-4 mb-10 lg:w-1/2">
             <h4 class="font-bold text-primary text-3xl mb-5">About Me</h4>
             <p class="font-roboto text-base text-white max-w-xl mb-10">
-              I am Adnan, college student of Informatics at Telkom University
-              who is very interested in the world of programming. Especially in
-              back-end development and networking on computers. I have a high
-              interest in something new that can improve my knowledge and my
-              quality.
+              I'm an Informatics graduate from Telkom University with a strong
+              interest in software engineering and application development. I
+              enjoy exploring programming concepts, learning new technologies,
+              and understanding how software can solve real-world problems. I'm
+              continuously working to improve my technical skills and broaden my
+              knowledge in building practical and efficient software solutions.
             </p>
           </div>
           <div class="w-full px-4 lg:w-1/2">
@@ -146,6 +152,7 @@
               <a
                 href="https://www.instagram.com/adsyhh16/"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="w-9 h-9 mr-3 rounded-full flex justify-center items-center border border-sec hover:border-white hover:bg-gray-400 hover:text-white"
               >
                 <svg
@@ -166,6 +173,7 @@
               <a
                 href="https://www.linkedin.com/in/muhammad-adnansyah/"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="w-9 h-9 mr-3 rounded-full flex justify-center items-center"
               >
                 <svg
@@ -185,6 +193,7 @@
               <a
                 href="https://github.com/adnsyhh"
                 target="_blank"
+                rel="noopener noreferrer"
                 class="w-9 h-9 mr-3 rounded-full flex justify-center items-center"
               >
                 <svg
@@ -211,179 +220,304 @@
 
     <section id="portfolio" class="pt-36 pb-16 bg-white">
       <div class="container">
-        <div class="w-full px-4">
-          <div
-            class="max-w-xl mx-auto text-center mb-16 sm:text-4xl lg:text-5xl"
-          >
+        <!-- Section Heading -->
+        <div class="w-full px-4 mb-16">
+          <div class="max-w-xl mx-auto text-center">
             <h4 class="font-semibold text-black mb-2 text-4xl">Portfolio</h4>
-            <h2 class="font-bold text-3xl mb-4">My Projects</h2>
+            <h2 class="font-bold text-3xl mb-4">Featured Projects</h2>
+            <p class="font-medium text-base text-gray-500">
+              A selection of projects I've worked on, focusing on software
+              engineering and application development.
+            </p>
           </div>
         </div>
+
+        <!-- Featured Projects -->
         <div
-          class="w-full px-4 flex flex-wrap justify-center xl:w-10/12 xl:mx-auto"
+          class="w-full px-4 flex flex-wrap justify-center xl:w-11/12 xl:mx-auto"
         >
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
-            </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              InnoRide - Android Vehicle Rental Application
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              InnoRide is a digital vehicle rental platform developed with a
-              monorepo approach, combining a Flutter-based mobile application
-              and an API backend using Laravel 12. The project is designed to
-              provide a seamless user experience in searching, booking and
-              managing rental vehicles, as well as providing an efficient
-              administration interface for service managers.
-            </p>
-            <a
-              href="https://github.com/adnsyhh/InnoRide-Project.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+          <!-- Autentik -->
+          <div class="mb-12 p-4 md:w-1/2 lg:w-1/3">
+            <div
+              class="rounded-xl shadow-md overflow-hidden"
+              style="height: 250px"
             >
+              <img
+                src="dist/img/autentik.png"
+                alt="Autentik"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+
+            <h3 class="font-bold text-xl text-black mt-5 mb-3">Autentik</h3>
+
+            <p class="font-medium text-sm text-gray-500 mb-4">
+              A digital document verification platform featuring text-matching
+              validation using RapidFuzz and activity verification through
+              Google Search API to support document authenticity assessment.
+            </p>
+
+            <p class="text-sm font-semibold text-gray-700 mb-5">
+              Laravel · FastAPI · Python · RapidFuzz · MySQL
+            </p>
+
+            <a
+              href="https://github.com/FaizMaula/autentik"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block text-sm font-semibold rounded-xl text-black border-2 border-black py-2 px-6 hover:bg-black hover:text-white transition duration-300"
+            >
+              GitHub
+            </a>
           </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
-            </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              Suaraku - Android Public Complaint Application
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              Suaraku is a web-based application designed to facilitate the
-              community in reporting the condition of public facilities and
-              expressing aspirations related to their surrounding environment.
-              Developed using Java with the Spring Boot framework, Suaraku aims
-              to increase public participation in the development and
-              maintenance of public facilities.
-            </p>
-            <a
-              href="https://github.com/Zramzek/Suaraku.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+          <!-- InnoRide -->
+          <div class="mb-12 p-4 md:w-1/2 lg:w-1/3">
+            <div
+              class="rounded-xl shadow-md overflow-hidden bg-gray-100"
+              style="
+                height: 250px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 8px;
+                box-sizing: border-box;
+              "
             >
+              <!-- Android Screenshot -->
+              <div
+                style="
+                  width: 35%;
+                  height: 100%;
+                  flex: 0 0 35%;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                "
+              >
+                <img
+                  src="dist/img/innoride-mobile.png"
+                  alt="InnoRide Android Application"
+                  style="
+                    max-width: 100%;
+                    max-height: 100%;
+                    width: auto;
+                    height: 100%;
+                    object-fit: contain;
+                  "
+                />
+              </div>
+
+              <!-- Web Admin Screenshot -->
+              <div
+                style="
+                  width: 65%;
+                  height: 100%;
+                  flex: 0 0 65%;
+                  overflow: hidden;
+                  border-radius: 6px;
+                "
+              >
+                <img
+                  src="dist/img/innoride-web.png"
+                  alt="InnoRide Admin Dashboard"
+                  style="width: 100%; height: 100%; object-fit: contain"
+                />
+              </div>
+            </div>
+
+            <h3 class="font-bold text-xl text-black mt-5 mb-3">InnoRide</h3>
+
+            <p class="font-medium text-sm text-gray-500 mb-4">
+              An integrated vehicle rental application with mobile features for
+              vehicle browsing, booking management, reviews, ratings, and
+              promotional discounts, alongside a web-based administration
+              platform.
+            </p>
+
+            <p class="text-sm font-semibold text-gray-700 mb-5">
+              Flutter · Laravel 12 · MySQL
+            </p>
+
+            <a
+              href="https://github.com/adnsyhh/InnoRide-Project"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block text-sm font-semibold rounded-xl text-black border-2 border-black py-2 px-6 hover:bg-black hover:text-white transition duration-300"
+            >
+              GitHub
+            </a>
           </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
-            </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              Nutrichef - Food Recipe Website
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              Nutrichef is a web-based application designed to help users manage
-              various recipes. Developed using the Laravel framework, Nutrichef
-              allows users to add, edit, and delete recipes according to their
-              needs.
-            </p>
-            <a
-              href="https://github.com/adnsyhh/Nutrichef.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+          <!-- Nutrichef -->
+          <div class="mb-12 p-4 md:w-1/2 lg:w-1/3">
+            <div
+              class="rounded-xl shadow-md overflow-hidden"
+              style="height: 250px"
             >
+              <img
+                src="dist/img/nutrichef.png"
+                alt="Nutrichef Food Recipe Website"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+
+            <h3 class="font-bold text-xl text-black mt-5 mb-3">Nutrichef</h3>
+
+            <p class="font-medium text-sm text-gray-500 mb-4">
+              A food recipe website with backend functionality for user
+              authentication, recipe search and filtering, and recipe
+              management, including adding and deleting recipes.
+            </p>
+
+            <p class="text-sm font-semibold text-gray-700 mb-5">
+              Laravel · MySQL
+            </p>
+
+            <a
+              href="https://github.com/adnsyhh/Nutrichef"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block text-sm font-semibold rounded-xl text-black border-2 border-black py-2 px-6 hover:bg-black hover:text-white transition duration-300"
+            >
+              GitHub
+            </a>
           </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
-            </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              Predict Students Dropout and Academic Success Using Decision Tree
-              & KNN
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              This is a predictive analytics project developed as a major
-              assignment in the Artificial Intelligence course. The project aims
-              to predict the likelihood of students dropping out or achieving
-              academic success by using Machine Learning algorithms,
-              specifically Decision Tree and K-Nearest Neighbors (KNN).
+        </div>
+
+        <!-- Other Projects -->
+        <div class="w-full px-4 mt-16">
+          <div class="max-w-xl mx-auto text-center mb-12">
+            <h2 class="font-bold text-3xl text-black mb-4">Other Projects</h2>
+            <p class="font-medium text-base text-gray-500">
+              Other academic and personal projects I've explored throughout my
+              learning journey.
             </p>
-            <a
-              href="https://github.com/FBNajis/Predict-Students-Dropout-and-Academic-Success-Using-Decision-Tree-KNN.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
-            >
           </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
-            </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              Game RPG
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              This project implements fighter selection as a solution to the
-              knapsack problem using two algorithmic approaches, namely Brute
-              Force and Greedy. Each fighter has strength attributes and other
-              values that will be used to select the optimal combination in a
-              team.
-            </p>
-            <a
-              href="https://github.com/adnsyhh/Game-RPG.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+          <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- Suaraku -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
             >
-          </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
+              <h3 class="font-bold text-lg text-black mb-2">Suaraku</h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A public complaint application designed to help communities
+                report public facility conditions and express concerns about
+                their surrounding environment.
+              </p>
+              <a
+                href="https://github.com/Zramzek/Suaraku"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
             </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              TCP-based Web Server
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              This project is an implementation of a simple web server based on
-              TCP (Transmission Control Protocol) protocol using socket
-              programming. This web server is able to receive and handle HTTP
-              requests from clients (browsers) and respond by sending static
-              HTML files.
-            </p>
-            <a
-              href="https://github.com/adnsyhh/Web-Server-Berbasis-TCP.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+            <!-- Student Dropout Prediction -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
             >
-          </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
+              <h3 class="font-bold text-lg text-black mb-2">
+                Student Dropout Prediction
+              </h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A machine learning project that predicts student dropout and
+                academic success using Decision Tree and K-Nearest Neighbors
+                algorithms.
+              </p>
+              <a
+                href="https://github.com/FBNajis/Predict-Students-Dropout-and-Academic-Success-Using-Decision-Tree-KNN"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
             </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              MobilEase
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              The MobilEase application is an application that serves to
-              facilitate data collection of vehicle rentals, especially cars.
-              This program performs data collection with a multi linkedlist
-              representation where the list has a parent list and child list.
-              The parent list contains the identity of the tenant such as the
-              tenant's name, the tenant's nik, the tenant's telephone number and
-              added with the rental time. While the child list contains the type
-              of car and car plate.
-            </p>
-            <a
-              href="https://github.com/adnsyhh/Aplikasi-Sederhana-Rental-Mobil.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+            <!-- Game RPG -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
             >
-          </div>
-          <div class="mb-12 p-8 md:w-1/3">
-            <div class="rounded-md shadow-md overflow-hidden">
-              <img src="" alt="" />
+              <h3 class="font-bold text-lg text-black mb-2">Game RPG</h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A fighter selection project that applies Brute Force and Greedy
+                algorithms to solve a knapsack-based team optimization problem.
+              </p>
+              <a
+                href="https://github.com/adnsyhh/Game-RPG"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
             </div>
-            <h3 class="font-semibold text-xl text-black mt-5 mb-3 text-center">
-              Date Type Classification
-            </h3>
-            <p class="font-medium text-base text-gray-500 mb-5">
-              This contains a Jupyter Notebook that implements the K-Nearest
-              Neighbors (KNN) classifier on the Ajwa or Medjool dataset. This
-              dataset is sourced from the UCI Machine Learning Repository..
-            </p>
-            <a
-              href="https://github.com/adnsyhh/Klasifikasi-Jenis-Kurma.git"
-              class="text-base font-semibold rounded-2xl text-black border-2 border-black bg-transparent py-3 px-8 hover:shadow-lg transition duration-300 ease-in-out"
-              >GitHub</a
+
+            <!-- TCP Web Server -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
             >
+              <h3 class="font-bold text-lg text-black mb-2">
+                TCP-based Web Server
+              </h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A simple web server implementation using TCP socket programming
+                to handle HTTP requests and serve static HTML files.
+              </p>
+              <a
+                href="https://github.com/adnsyhh/Web-Server-Berbasis-TCP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
+            </div>
+
+            <!-- MobilEase -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
+            >
+              <h3 class="font-bold text-lg text-black mb-2">MobilEase</h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A vehicle rental data management application implementing a
+                multi-linked-list data structure to organize tenant and vehicle
+                information.
+              </p>
+              <a
+                href="https://github.com/adnsyhh/Aplikasi-Sederhana-Rental-Mobil"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
+            </div>
+
+            <!-- Date Type Classification -->
+            <div
+              class="p-6 rounded-xl border border-gray-200 hover:shadow-md transition"
+            >
+              <h3 class="font-bold text-lg text-black mb-2">
+                Date Type Classification
+              </h3>
+              <p class="text-sm text-gray-500 mb-4">
+                A K-Nearest Neighbors classification project using the Ajwa and
+                Medjool date dataset from the UCI Machine Learning Repository.
+              </p>
+              <a
+                href="https://github.com/adnsyhh/Klasifikasi-Jenis-Kurma"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-sm font-semibold text-black underline"
+              >
+                View on GitHub →
+              </a>
+            </div>
           </div>
         </div>
       </div>
